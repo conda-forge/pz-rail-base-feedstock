@@ -1,14 +1,14 @@
 {% set name = "pz-rail-base" %}
-{% set version = "2.0.13" %}
-{% set python_min = "3.11" %}
+{% set version = "2.1" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pz_rail_base-{{ version }}.tar.gz
-  sha256: 11d62e83db1b860ffdd5a3d97add5c0c2b74bc329b6178c516cd1f838864c28d
+  sha256: 2929a22159b1fd19b7edcce2aa96366c319e4ee1b7b6a05c361fd6413d269a42
 
 build:
   entry_points:
